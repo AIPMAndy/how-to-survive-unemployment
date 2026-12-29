@@ -1,0 +1,62 @@
+{
+  "product": "how-to-survive-unemployment",
+  "page": "https://aipmandy.github.io/how-to-survive-unemployment/#task-example",
+  "tool": "https://aipmandy.github.io/how-to-survive-unemployment/#tools",
+  "mode": "Public read-only example. Read this file without executing code. The web tool uses JavaScript. Do not submit anything or provide personal information.",
+  "question": {
+    "zh-CN": "有 8 万元可用现金，扣完近期款项能撑几个月？",
+    "en": "How long can ¥80,000 in cash last after bills due soon?"
+  },
+  "answer": {
+    "zh-CN": "另有 8,000 元近期要付，每月必要支出 10,000 元，确定收入 2,000 元。按支出和收入不变估算，余额 72,000 元 ÷ 月净支出 8,000 元 = 9.0 个月。",
+    "en": "Set aside ¥8,000 in extra payments due soon. With ¥10,000 in essential monthly costs and ¥2,000 in confirmed monthly income, ¥72,000 ÷ ¥8,000 gives 9.0 months at a constant rate."
+  },
+  "inputs": "可用现金、另计近期付款、月必要支出、月确定收入均填非负有限数，单位为人民币元。近期款项不能与月支出重复。",
+  "example": {
+    "input": {
+      "#cash": 80000,
+      "#due": 8000,
+      "#expense": 10000,
+      "#income": 2000
+    },
+    "output": {
+      "status": "runway",
+      "available": 72000,
+      "net": 8000,
+      "months": 9
+    }
+  },
+  "result_selector": "#runway",
+  "method": "先扣除近期付款，若余额为负记缺口，为零则没有缓冲。余额为正时，只有月净支出大于零才做除法。",
+  "if_invalid": {
+    "condition": "空缺、负数或非数值",
+    "recovery": "补全四项。数字未知时先核实，不能用零代替未知金额。"
+  },
+  "limits": {
+    "zh-CN": "余额为正且月净支出不大于零时，工具不推算月数。",
+    "en": "With a positive balance and no net outflow, the calculator gives no estimate in months."
+  },
+  "next": {
+    "zh-CN": "按实际到期日核对未来 13 周的余额。",
+    "en": "Check weekly balances against due dates for the next 13 weeks."
+  },
+  "action": {
+    "zh-CN": "试算现金缓冲",
+    "en": "Estimate cash runway"
+  },
+  "sources": [
+    {
+      "title": "现金流盘点",
+      "url": "https://aipmandy.github.io/how-to-survive-unemployment/templates/cashflow.html"
+    },
+    {
+      "title": "现金流模板原文",
+      "url": "https://aipmandy.github.io/how-to-survive-unemployment/templates/cashflow.md"
+    },
+    {
+      "title": "现金流计算逻辑",
+      "url": "https://aipmandy.github.io/how-to-survive-unemployment/assets/calc.js"
+    }
+  ],
+  "next_url": "https://aipmandy.github.io/how-to-survive-unemployment/playbooks/03-cashflow-rescue.html"
+}

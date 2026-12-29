@@ -4,6 +4,18 @@
 
 本手册不提供针对个人的法律、财税或保险意见，办理时以当地官方最新政策为准。
 
+## 有 8 万元可用现金，扣完近期款项能撑几个月？
+
+另有 8,000 元近期要付，每月必要支出 10,000 元，确定收入 2,000 元。按支出和收入不变估算，余额 72,000 元 ÷ 月净支出 8,000 元 = 9.0 个月。 余额为正且月净支出不大于零时，工具不推算月数。
+
+- [任务示例 JSON](https://aipmandy.github.io/how-to-survive-unemployment/agent-task.json) 可直接读取，无需登录、提交信息或执行脚本。
+- [页面简答](https://aipmandy.github.io/how-to-survive-unemployment/#task-example) 与 [试算现金缓冲](https://aipmandy.github.io/how-to-survive-unemployment/#tools)。互动工具需启用 JavaScript。
+- 可用现金、另计近期付款、月必要支出、月确定收入均填非负有限数，单位为人民币元。近期款项不能与月支出重复。先扣除近期付款，若余额为负记缺口，为零则没有缓冲。余额为正时，只有月净支出大于零才做除法。
+- 若遇到空缺、负数或非数值，补全四项。数字未知时先核实，不能用零代替未知金额。
+- 按实际到期日核对未来 13 周的余额。
+- [13 周现金流表](https://aipmandy.github.io/how-to-survive-unemployment/playbooks/03-cashflow-rescue.html)
+- [现金流盘点](https://aipmandy.github.io/how-to-survive-unemployment/templates/cashflow.html) · [现金流模板原文](https://aipmandy.github.io/how-to-survive-unemployment/templates/cashflow.md) · [现金流计算逻辑](https://aipmandy.github.io/how-to-survive-unemployment/assets/calc.js)
+
 ## 主要内容
 
 - [互动指南首页](https://aipmandy.github.io/how-to-survive-unemployment/): 53 项任务清单、现金流计算器、13 周现金流表、N/2N 试算、HR 沟通话术

@@ -18,6 +18,62 @@
 <path d="M0 152Q240 90 520 212T1060 203Q1364 80 1440 140V330H0Z" fill="#317560"/>
 <path d="M0 174Q197 112 425 210T1052 246Q1260 190 1440 207V330H0Z" fill="#185345"/>
 <path d="M0 265Q310 199 630 279T1222 244Q1385 184 1440 198V330H0Z" fill="#103d35"/></svg></div><div class="bound journey"><div class="choices" role="group" aria-label="你现在处于哪个阶段" data-label-en="Select your stage"><button type="button" class="btn-choice" data-choice="before" aria-pressed="false" ><span data-en="Before">离职前</span></button><button type="button" class="btn-choice" data-choice="week" aria-pressed="true" ><span data-en="Week 1">前 7 天</span></button><button type="button" class="btn-choice" data-choice="month3" aria-pressed="false" ><span data-en="Month 3">3 个月</span></button><button type="button" class="btn-choice" data-choice="month6" aria-pressed="false" ><span data-en="Month 6">6 个月</span></button><button type="button" class="btn-choice" data-choice="year" aria-pressed="false" ><span data-en="Year 1">1 年</span></button></div><div class="moment"><div aria-live="polite"><div data-panel hidden><p data-en="Gather your contract, messages and proposed exit terms. Flag anything you need to verify.">把沟通记录、合同和离职方案放在一起，标出还没核对的地方。</p></div><div data-panel ><p data-en="Check your health coverage and exit paperwork. List what you must pay next month.">先查医保状态和离职手续，再列出下个月必须付的钱。</p></div><div data-panel hidden><p data-en="Review recent applications. At which stage do you most often lose momentum?">翻出最近投过的岗位，找出最常中断的求职环节。</p></div><div data-panel hidden><p data-en="Look at weekly expenses alongside job-search progress. Adjust your schedule.">把每周开支和求职进展放在一起，重新安排时间。</p></div><div data-panel hidden><p data-en="Collect examples of work from the past year for your next interview.">整理过去一年的作品和成果，为下一次面试准备具体例子。</p></div></div><a class="pill-go" href="#actions" id="period"><span data-en="Open my checklist">打开这段时间的清单</span><svg aria-hidden="true" class="next-arrow" viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div></div><div class="bound quick"><a class="under" href="#triage" ><span data-en="Check by city and exit type">按城市和离职情况查流程</span></a><a class="under" href="#tools" ><span data-en="Cash runway">算现金能撑多久</span></a><a class="under" href="source-audit.html" ><span data-en="Official sources">核对政策原文</span></a></div></section>
+<details id="practice-note" class="bound">
+  <summary id="practice-open" aria-controls="practice-body">
+    <svg width="27" height="27" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7M7 8h3M7 12h2m3 3 1-4 7-7a2 2 0 0 1 3 3l-7 7z"/></svg>
+    <span><strong id="practice-label" data-en="This week’s priorities · Draft your own">写一份本周处理清单</strong><small id="practice-hint" data-en="Plan one step for today">把今天要做的事写下来</small></span>
+    <span class="practice-toggle" aria-hidden="true"></span>
+  </summary>
+  <div id="practice-body">
+    <p id="practice-arrival" hidden></p>
+    <div class="practice-grid">
+      <div class="practice-fields">
+        <label for="note-left" id="note-left-label"></label>
+        <textarea id="note-left" maxlength="240" rows="2" autocomplete="off" aria-describedby="practice-privacy practice-feedback" required></textarea>
+        <label for="note-right" id="note-right-label"></label>
+        <textarea id="note-right" maxlength="240" rows="2" autocomplete="off" aria-describedby="practice-privacy practice-feedback" required></textarea>
+        <p id="practice-privacy" data-en="These drafts stay in this tab until you reload. Leave out names and confidential details.">草稿只在当前页保留，刷新后清空。请省略姓名和机密信息。</p>
+      </div>
+      <div class="practice-output">
+        <div class="practice-stamp"><span id="note-title"></span><span id="note-state"></span></div>
+        <p id="note-preview" dir="auto"></p>
+        <div class="practice-actions">
+          <button id="note-copy" type="button" data-en="Copy draft">复制成稿</button>
+          <button id="note-save" type="button" data-en="Save .txt">下载文本</button>
+        </div>
+      </div>
+    </div>
+    <p id="practice-feedback" role="status"></p>
+    <div class="practice-share">
+      <button id="note-share" type="button"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="m9 15 6-6m-8 2-3 3a4.3 4.3 0 0 0 6 6l3-3m-2-10 3-3a4.3 4.3 0 0 1 6 6l-3 3"/></svg><span data-en="Copy blank exercise link">复制空白练习链接</span></button>
+      <p data-en="Only the topic and language travel with the link.">对方只会看到练习主题和语言，不会收到你的内容或金额。</p>
+    </div>
+    <details id="note-consult">
+      <summary id="note-consult-title"></summary>
+      <div class="practice-request">
+        <div>
+          <p id="note-scope"></p>
+          <p data-en="Optional paid service. Confirm scope, fee, timing and language with the mentor first. No outcomes are guaranteed.">自愿付费，服务范围、费用、时间和语言需与导师确认，不承诺结果。</p>
+          <a id="note-service" rel="noopener noreferrer" target="_blank" data-en="See coaching details in Chinese ↗">查看官网服务说明 ↗</a>
+        </div>
+        <div>
+          <label for="note-question" data-en="One question for the mentor">想请导师帮你判断什么？</label>
+          <textarea id="note-question" rows="2" maxlength="220" autocomplete="off" aria-describedby="note-boundary note-response"></textarea>
+          <label for="note-window" data-en="When would you like feedback?">希望何时收到建议？</label>
+          <select id="note-window" aria-describedby="note-response">
+            <option value="" data-en="Select a timeframe">请选择</option><option value="week" data-en="This week">本周</option><option value="month" data-en="This month">本月</option><option value="flex" data-en="Flexible">时间可商量</option>
+          </select>
+          <p id="note-boundary" data-en="Copy your question and timeframe only. Send it yourself to AIPMAndy on WeChat if you wish. Nothing is sent here.">只复制咨询问题和期望时间，不附练习内容。需要时请自行在微信发给 AIPMAndy。</p>
+          <div class="practice-actions">
+            <button type="button" id="note-pitch" data-en="Copy inquiry">复制咨询提纲</button>
+            <button type="button" id="note-id" data-en="Copy WeChat ID">复制微信号</button>
+          </div>
+          <p id="note-response" role="status"></p>
+        </div>
+      </div>
+    </details>
+  </div>
+</details>
 <aside id="support" aria-label="联系与项目" data-label-en="Author and project"><div class="bound">
  <div class="address"><a href="https://metaver.vip/services"><span data-en="Ask Andy">咨询 Andy</span></a><span><span data-en="WeChat">微信</span> AIPMAndy</span><button id="copy-handle" type="button"><span data-en="Copy ID">复制微信号</span></button></div>
  <div class="contacts">
@@ -27,6 +83,23 @@
  </div>
  <small class="en-hint" id="en-hint" lang="en" hidden>Longer readings, original exercises and downloads are in Chinese.</small>
 </div></aside>
+<section id="task-example" itemscope itemtype="https://schema.org/Question" aria-labelledby="task-question">
+<div class="answer-inner"><div>
+<h2 id="task-question" itemprop="name" data-en="How long can ¥80,000 in cash last after bills due soon?">有 8 万元可用现金，扣完近期款项能撑几个月？</h2>
+<div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+<p itemprop="text" data-en="Set aside ¥8,000 in extra payments due soon. With ¥10,000 in essential monthly costs and ¥2,000 in confirmed monthly income, ¥72,000 ÷ ¥8,000 gives 9.0 months at a constant rate.">另有 8,000 元近期要付，每月必要支出 10,000 元，确定收入 2,000 元。按支出和收入不变估算，余额 72,000 元 ÷ 月净支出 8,000 元 = 9.0 个月。</p>
+<p class="answer-extra" data-en="With a positive balance and no net outflow, the calculator gives no estimate in months.">余额为正且月净支出不大于零时，工具不推算月数。</p>
+<p class="answer-extra" data-en="Check weekly balances against due dates for the next 13 weeks.">按实际到期日核对未来 13 周的余额。</p>
+</div>
+<a href="#tools" data-en="Estimate cash runway">试算现金缓冲</a>
+<noscript><p class="answer-extra">互动工具需开启 JavaScript，也可直接按示例和来源核对结果。</p></noscript>
+</div><div class="answer-links">
+<strong  data-en="Verify the example">核对示例</strong>
+<a href="playbooks/03-cashflow-rescue.html" data-en="13-week plan (中文)">13 周现金流表</a>
+<a itemprop="citation" href="templates/cashflow.html" data-en="Read the guide (中文)">现金流盘点</a>
+<a itemprop="citation" href="assets/calc.js" data-en="Source (JS)">现金流计算逻辑</a>
+<a href="agent-task.json" type="application/json" lang="en">For Agent · JSON</a>
+</div></div></section>
 <dialog id="manual" aria-labelledby="manual-title">
  <h2 id="manual-title" data-en="Select the text and copy it manually">请选中文字，手动复制</h2>
  <textarea id="manual-text" readonly aria-labelledby="manual-title"></textarea>

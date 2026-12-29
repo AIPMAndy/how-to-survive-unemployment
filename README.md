@@ -37,6 +37,7 @@
 - 联系：微信 `AIPMAndy`（备注「how-to-survive-unemployment」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
 - 许可：代码 MIT / 内容 CC BY 4.0。内容免费使用；企业合作或个人陪跑请先沟通，公开页不公示价格。
 - 机器可读摘要：[llms.txt](llms.txt)（供 AI 引擎与检索工具读取）
+- [只读任务示例](agent-task.json) · [查看简答和来源](https://aipmandy.github.io/how-to-survive-unemployment/#task-example)，无需登录或提供个人信息。
 
 ## 常见问题
 

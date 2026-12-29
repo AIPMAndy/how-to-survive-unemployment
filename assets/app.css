@@ -411,3 +411,73 @@ footer .wrap a,#main .sub a{text-decoration:underline;text-underline-offset:3px}
  html:lang(en) #lead .btn-choice{line-height:1.25;white-space:normal;text-wrap:balance}
 }
 }
+/* A single fold-out exercise uses the palette and grid of this guide. */
+#practice-note{display:block;width:100%;max-width:none;box-sizing:border-box;margin:0 auto;padding:0 max(5.5%,calc((100% - var(--reading))/2));color:var(--pen);background:var(--sheet);font:inherit;font-size:16px;line-height:1.55;letter-spacing:normal;border:0;border-top:1px solid var(--rule);box-shadow:none;scroll-margin-top:86px;border-radius:0;overflow-wrap:anywhere}
+#practice-note[hidden],#practice-note [hidden]{display:none}
+#practice-note :is(svg,button,input,textarea,select){box-sizing:border-box}
+#practice-note summary{display:flex;gap:16px;align-items:center;margin:0;padding:19px 0;font-size:16px;color:var(--pen);cursor:pointer;list-style:none;background:none;text-align:left;min-height:48px}
+#practice-note summary::-webkit-details-marker{display:none}
+#practice-note svg{flex:none;color:var(--spot)}
+#practice-note summary>span{min-width:0}
+#practice-note summary strong{display:block;font-size:clamp(17px,1.45vw,21px);font-weight:680;letter-spacing:-.018em;color:var(--pen);line-height:1.35}
+#practice-note summary small{display:block;margin-top:4px;font-size:14px;line-height:1.45;color:var(--soft)}
+#practice-note .practice-toggle{margin-left:auto;color:var(--spot);font:400 27px/1 system-ui;flex:none;width:34px;text-align:center}
+#practice-note .practice-toggle:after{content:"+"}
+#practice-note[open] .practice-toggle:after{content:"−"}
+#practice-note summary:hover strong,#practice-note a:hover{text-decoration:underline;text-underline-offset:4px}
+#practice-note .practice-grid,#practice-note .practice-request{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,5vw,64px);padding:10px 0}
+#practice-note .practice-fields,#practice-note .practice-request>div{min-width:0}
+#practice-note p{color:var(--soft);margin:10px 0 0;font-size:14px;line-height:1.6;letter-spacing:0;max-width:none}
+#practice-note #practice-arrival{border-left:3px solid var(--spot);padding:6px 12px;margin:0 0 16px;color:var(--pen)}
+#practice-note label{display:block;font-size:15px;font-weight:620;color:var(--pen);margin:0 0 7px;line-height:1.55}
+#practice-note textarea+label{margin-top:17px}
+#practice-note :is(textarea,select){display:block;background:var(--sheet);border:1px solid var(--soft);font:inherit;font-size:16px;line-height:1.45;min-height:46px;padding:11px 13px;border-radius:7px;width:100%;max-width:100%;min-width:0;color:var(--pen);resize:vertical;margin:0;scroll-margin-block:104px}
+#practice-note option{color:var(--pen);background:var(--sheet)}
+#practice-note :is(textarea,select)[aria-invalid=true]{box-shadow:0 0 0 2px var(--spot)}
+#practice-note :is(button,select,a,summary,textarea):focus-visible{outline:3px solid var(--spot);outline-offset:4px}
+#practice-note .practice-output{display:flex;flex-direction:column;min-width:0;align-self:stretch;padding:clamp(18px,2.2vw,32px);background:color-mix(in srgb,var(--spot) 6%,var(--sheet));color:var(--pen);border:1px solid var(--rule);border-top:3px solid var(--spot);border-radius:3px 3px 10px 10px}
+#practice-note .practice-stamp{display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding-bottom:13px;border-bottom:1px dashed var(--rule);color:var(--spot);font-size:15px;font-weight:660;line-height:1.4}
+#practice-note #note-state{flex:0 1 auto;text-align:end;min-width:64px;font-size:13px;color:var(--soft);font-weight:500}
+#practice-note #note-preview{white-space:pre-wrap;overflow-wrap:anywhere;color:var(--pen);font-size:17px;line-height:1.65;margin:18px 0 22px;text-align:start;flex:1}
+#practice-note .practice-actions,#practice-note .practice-share{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+#practice-note :is(button,a){display:inline-flex;align-items:center;gap:8px;justify-content:center;min-height:46px;color:var(--spot);border:1px solid currentColor;font:inherit;font-size:15px;font-weight:630;border-radius:7px;line-height:1.35;cursor:pointer;padding:10px 17px;white-space:normal;max-width:100%;width:auto;margin:0;text-decoration:none;background:transparent;box-shadow:none;transform:none}
+#practice-note :is(#note-copy,#note-pitch){color:var(--on-spot);background:var(--spot);border-color:var(--spot)}
+#practice-note :is(a,#note-share){border:0;padding-inline:0;text-decoration:underline;text-underline-offset:4px}
+#practice-note .practice-share{gap:6px 22px;margin:0 0 8px}
+#practice-note .practice-share p{margin:0}
+#practice-note [role=status]{min-height:1.6em;font-size:15px;margin:2px 0 0;color:var(--pen);font-weight:520}
+#practice-note #note-consult{border:0;border-top:1px solid var(--rule);box-shadow:none;border-radius:0;background:transparent;overflow:visible;padding:0;margin:0}
+#practice-note #note-consult summary{color:var(--soft);font-size:15px;font-weight:580;padding:16px 0;justify-content:space-between}
+#practice-note #note-consult summary:after{content:"+";color:var(--spot);font-size:21px}
+#practice-note #note-consult[open] summary:after{content:"−"}
+#practice-note #note-scope{font-size:17px;color:var(--pen);margin-top:0}
+#practice-note #note-boundary{margin-bottom:14px}
+#practice-note #note-response{margin:10px 0 18px}
+@media(max-width:760px){
+ #practice-note{padding-inline:18px}
+ #practice-note .practice-grid,#practice-note .practice-request{grid-template-columns:minmax(0,1fr);gap:18px}
+ #practice-note summary{gap:11px;padding-block:16px}
+ #practice-note summary strong{font-size:16px}
+ #practice-note .practice-toggle{width:22px}
+ #practice-note .practice-actions button{padding:10px 13px;flex:1 0 auto}
+ #practice-note .practice-share{padding-bottom:12px;gap:0}
+ #practice-note #note-preview{font-size:16px}
+}
+@media(pointer:coarse){#practice-note button{min-height:48px}}
+@media print{#practice-note :is(button,.practice-share,#note-consult,.practice-fields,[role=status],summary){display:none}#practice-note .practice-grid{display:block}}
+
+@media(scripting:none){#practice-note{display:none}}
+
+#practice-note .practice-output{border-radius:20px}#practice-note .practice-actions button{border-radius:999px}
+
+/* Worked example. Keep the answer and citations readable without JavaScript. */
+#task-example{background:var(--sheet);color:var(--pen);font:normal 16px/1.65 "Avenir Next","PingFang SC","Helvetica Neue",Arial,sans-serif;padding:clamp(24px,3vw,44px) 0;scroll-margin-top:84px;border-bottom:1px solid var(--rule);text-align:left;overflow-wrap:anywhere}
+#task-example .answer-inner{width:min(var(--reading),89%);margin-inline:auto;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(18px,4vw,60px);align-items:start}
+#task-example h2{font-family:inherit;font-weight:650;font-size:clamp(1.18rem,2vw,1.5rem);line-height:1.4;color:inherit;letter-spacing:normal;margin:0;text-wrap:pretty}
+#task-example p{margin:9px 0 0;max-width:75ch;line-height:1.65;font-size:1rem;color:inherit}
+#task-example .answer-extra{font-size:0.94rem;color:var(--soft)}
+#task-example .answer-links{display:flex;align-items:center;gap:0 1.1rem;flex-wrap:wrap}
+#task-example a{color:var(--spot);display:inline-flex;align-items:center;min-height:44px;padding:0;line-height:1.5;font-size:0.94rem;font-weight:600;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
+#task-example a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+#task-example .answer-links strong{display:block;width:100%;font-size:.83rem;margin:0}
+@media(max-width:750px){#task-example .answer-inner{grid-template-columns:1fr;gap:10px}#task-example .answer-links{border-top:1px solid var(--rule);padding-top:14px}}

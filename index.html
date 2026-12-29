@@ -424,6 +424,76 @@ footer .wrap a,#main .sub a{text-decoration:underline;text-underline-offset:3px}
  html:lang(en) #lead .btn-choice{line-height:1.25;white-space:normal;text-wrap:balance}
 }
 }
+/* A single fold-out exercise uses the palette and grid of this guide. */
+#practice-note{display:block;width:100%;max-width:none;box-sizing:border-box;margin:0 auto;padding:0 max(5.5%,calc((100% - var(--reading))/2));color:var(--pen);background:var(--sheet);font:inherit;font-size:16px;line-height:1.55;letter-spacing:normal;border:0;border-top:1px solid var(--rule);box-shadow:none;scroll-margin-top:86px;border-radius:0;overflow-wrap:anywhere}
+#practice-note[hidden],#practice-note [hidden]{display:none}
+#practice-note :is(svg,button,input,textarea,select){box-sizing:border-box}
+#practice-note summary{display:flex;gap:16px;align-items:center;margin:0;padding:19px 0;font-size:16px;color:var(--pen);cursor:pointer;list-style:none;background:none;text-align:left;min-height:48px}
+#practice-note summary::-webkit-details-marker{display:none}
+#practice-note svg{flex:none;color:var(--spot)}
+#practice-note summary>span{min-width:0}
+#practice-note summary strong{display:block;font-size:clamp(17px,1.45vw,21px);font-weight:680;letter-spacing:-.018em;color:var(--pen);line-height:1.35}
+#practice-note summary small{display:block;margin-top:4px;font-size:14px;line-height:1.45;color:var(--soft)}
+#practice-note .practice-toggle{margin-left:auto;color:var(--spot);font:400 27px/1 system-ui;flex:none;width:34px;text-align:center}
+#practice-note .practice-toggle:after{content:"+"}
+#practice-note[open] .practice-toggle:after{content:"−"}
+#practice-note summary:hover strong,#practice-note a:hover{text-decoration:underline;text-underline-offset:4px}
+#practice-note .practice-grid,#practice-note .practice-request{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,5vw,64px);padding:10px 0}
+#practice-note .practice-fields,#practice-note .practice-request>div{min-width:0}
+#practice-note p{color:var(--soft);margin:10px 0 0;font-size:14px;line-height:1.6;letter-spacing:0;max-width:none}
+#practice-note #practice-arrival{border-left:3px solid var(--spot);padding:6px 12px;margin:0 0 16px;color:var(--pen)}
+#practice-note label{display:block;font-size:15px;font-weight:620;color:var(--pen);margin:0 0 7px;line-height:1.55}
+#practice-note textarea+label{margin-top:17px}
+#practice-note :is(textarea,select){display:block;background:var(--sheet);border:1px solid var(--soft);font:inherit;font-size:16px;line-height:1.45;min-height:46px;padding:11px 13px;border-radius:7px;width:100%;max-width:100%;min-width:0;color:var(--pen);resize:vertical;margin:0;scroll-margin-block:104px}
+#practice-note option{color:var(--pen);background:var(--sheet)}
+#practice-note :is(textarea,select)[aria-invalid=true]{box-shadow:0 0 0 2px var(--spot)}
+#practice-note :is(button,select,a,summary,textarea):focus-visible{outline:3px solid var(--spot);outline-offset:4px}
+#practice-note .practice-output{display:flex;flex-direction:column;min-width:0;align-self:stretch;padding:clamp(18px,2.2vw,32px);background:color-mix(in srgb,var(--spot) 6%,var(--sheet));color:var(--pen);border:1px solid var(--rule);border-top:3px solid var(--spot);border-radius:3px 3px 10px 10px}
+#practice-note .practice-stamp{display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding-bottom:13px;border-bottom:1px dashed var(--rule);color:var(--spot);font-size:15px;font-weight:660;line-height:1.4}
+#practice-note #note-state{flex:0 1 auto;text-align:end;min-width:64px;font-size:13px;color:var(--soft);font-weight:500}
+#practice-note #note-preview{white-space:pre-wrap;overflow-wrap:anywhere;color:var(--pen);font-size:17px;line-height:1.65;margin:18px 0 22px;text-align:start;flex:1}
+#practice-note .practice-actions,#practice-note .practice-share{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+#practice-note :is(button,a){display:inline-flex;align-items:center;gap:8px;justify-content:center;min-height:46px;color:var(--spot);border:1px solid currentColor;font:inherit;font-size:15px;font-weight:630;border-radius:7px;line-height:1.35;cursor:pointer;padding:10px 17px;white-space:normal;max-width:100%;width:auto;margin:0;text-decoration:none;background:transparent;box-shadow:none;transform:none}
+#practice-note :is(#note-copy,#note-pitch){color:var(--on-spot);background:var(--spot);border-color:var(--spot)}
+#practice-note :is(a,#note-share){border:0;padding-inline:0;text-decoration:underline;text-underline-offset:4px}
+#practice-note .practice-share{gap:6px 22px;margin:0 0 8px}
+#practice-note .practice-share p{margin:0}
+#practice-note [role=status]{min-height:1.6em;font-size:15px;margin:2px 0 0;color:var(--pen);font-weight:520}
+#practice-note #note-consult{border:0;border-top:1px solid var(--rule);box-shadow:none;border-radius:0;background:transparent;overflow:visible;padding:0;margin:0}
+#practice-note #note-consult summary{color:var(--soft);font-size:15px;font-weight:580;padding:16px 0;justify-content:space-between}
+#practice-note #note-consult summary:after{content:"+";color:var(--spot);font-size:21px}
+#practice-note #note-consult[open] summary:after{content:"−"}
+#practice-note #note-scope{font-size:17px;color:var(--pen);margin-top:0}
+#practice-note #note-boundary{margin-bottom:14px}
+#practice-note #note-response{margin:10px 0 18px}
+@media(max-width:760px){
+ #practice-note{padding-inline:18px}
+ #practice-note .practice-grid,#practice-note .practice-request{grid-template-columns:minmax(0,1fr);gap:18px}
+ #practice-note summary{gap:11px;padding-block:16px}
+ #practice-note summary strong{font-size:16px}
+ #practice-note .practice-toggle{width:22px}
+ #practice-note .practice-actions button{padding:10px 13px;flex:1 0 auto}
+ #practice-note .practice-share{padding-bottom:12px;gap:0}
+ #practice-note #note-preview{font-size:16px}
+}
+@media(pointer:coarse){#practice-note button{min-height:48px}}
+@media print{#practice-note :is(button,.practice-share,#note-consult,.practice-fields,[role=status],summary){display:none}#practice-note .practice-grid{display:block}}
+
+@media(scripting:none){#practice-note{display:none}}
+
+#practice-note .practice-output{border-radius:20px}#practice-note .practice-actions button{border-radius:999px}
+
+/* Worked example. Keep the answer and citations readable without JavaScript. */
+#task-example{background:var(--sheet);color:var(--pen);font:normal 16px/1.65 "Avenir Next","PingFang SC","Helvetica Neue",Arial,sans-serif;padding:clamp(24px,3vw,44px) 0;scroll-margin-top:84px;border-bottom:1px solid var(--rule);text-align:left;overflow-wrap:anywhere}
+#task-example .answer-inner{width:min(var(--reading),89%);margin-inline:auto;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(18px,4vw,60px);align-items:start}
+#task-example h2{font-family:inherit;font-weight:650;font-size:clamp(1.18rem,2vw,1.5rem);line-height:1.4;color:inherit;letter-spacing:normal;margin:0;text-wrap:pretty}
+#task-example p{margin:9px 0 0;max-width:75ch;line-height:1.65;font-size:1rem;color:inherit}
+#task-example .answer-extra{font-size:0.94rem;color:var(--soft)}
+#task-example .answer-links{display:flex;align-items:center;gap:0 1.1rem;flex-wrap:wrap}
+#task-example a{color:var(--spot);display:inline-flex;align-items:center;min-height:44px;padding:0;line-height:1.5;font-size:0.94rem;font-weight:600;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
+#task-example a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+#task-example .answer-links strong{display:block;width:100%;font-size:.83rem;margin:0}
+@media(max-width:750px){#task-example .answer-inner{grid-template-columns:1fr;gap:10px}#task-example .answer-links{border-top:1px solid var(--rule);padding-top:14px}}
 </style><link rel="alternate" type="text/plain" href="llms.txt" title="手册导读 (text)"></head><body><div id="top"></div>
 <a class="jump-link" href="#lead"><span data-en="Skip to main content">跳到主要内容</span></a>
 <header id="mast"><div class="bound">
@@ -444,6 +514,62 @@ footer .wrap a,#main .sub a{text-decoration:underline;text-underline-offset:3px}
 <path d="M0 152Q240 90 520 212T1060 203Q1364 80 1440 140V330H0Z" fill="#317560"/>
 <path d="M0 174Q197 112 425 210T1052 246Q1260 190 1440 207V330H0Z" fill="#185345"/>
 <path d="M0 265Q310 199 630 279T1222 244Q1385 184 1440 198V330H0Z" fill="#103d35"/></svg></div><div class="bound journey"><div class="choices" role="group" aria-label="你现在处于哪个阶段" data-label-en="Select your stage"><button type="button" class="btn-choice" data-choice="before" aria-pressed="false" ><span data-en="Before">离职前</span></button><button type="button" class="btn-choice" data-choice="week" aria-pressed="true" ><span data-en="Week 1">前 7 天</span></button><button type="button" class="btn-choice" data-choice="month3" aria-pressed="false" ><span data-en="Month 3">3 个月</span></button><button type="button" class="btn-choice" data-choice="month6" aria-pressed="false" ><span data-en="Month 6">6 个月</span></button><button type="button" class="btn-choice" data-choice="year" aria-pressed="false" ><span data-en="Year 1">1 年</span></button></div><div class="moment"><div aria-live="polite"><div data-panel hidden><p data-en="Gather your contract, messages and proposed exit terms. Flag anything you need to verify.">把沟通记录、合同和离职方案放在一起，标出还没核对的地方。</p></div><div data-panel ><p data-en="Check your health coverage and exit paperwork. List what you must pay next month.">先查医保状态和离职手续，再列出下个月必须付的钱。</p></div><div data-panel hidden><p data-en="Review recent applications. At which stage do you most often lose momentum?">翻出最近投过的岗位，找出最常中断的求职环节。</p></div><div data-panel hidden><p data-en="Look at weekly expenses alongside job-search progress. Adjust your schedule.">把每周开支和求职进展放在一起，重新安排时间。</p></div><div data-panel hidden><p data-en="Collect examples of work from the past year for your next interview.">整理过去一年的作品和成果，为下一次面试准备具体例子。</p></div></div><a class="pill-go" href="#actions" id="period"><span data-en="Open my checklist">打开这段时间的清单</span><svg aria-hidden="true" class="next-arrow" viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div></div><div class="bound quick"><a class="under" href="#triage" ><span data-en="Check by city and exit type">按城市和离职情况查流程</span></a><a class="under" href="#tools" ><span data-en="Cash runway">算现金能撑多久</span></a><a class="under" href="source-audit.html" ><span data-en="Official sources">核对政策原文</span></a></div></section>
+<details id="practice-note" class="bound">
+  <summary id="practice-open" aria-controls="practice-body">
+    <svg width="27" height="27" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7M7 8h3M7 12h2m3 3 1-4 7-7a2 2 0 0 1 3 3l-7 7z"/></svg>
+    <span><strong id="practice-label" data-en="This week’s priorities · Draft your own">写一份本周处理清单</strong><small id="practice-hint" data-en="Plan one step for today">把今天要做的事写下来</small></span>
+    <span class="practice-toggle" aria-hidden="true"></span>
+  </summary>
+  <div id="practice-body">
+    <p id="practice-arrival" hidden></p>
+    <div class="practice-grid">
+      <div class="practice-fields">
+        <label for="note-left" id="note-left-label"></label>
+        <textarea id="note-left" maxlength="240" rows="2" autocomplete="off" aria-describedby="practice-privacy practice-feedback" required></textarea>
+        <label for="note-right" id="note-right-label"></label>
+        <textarea id="note-right" maxlength="240" rows="2" autocomplete="off" aria-describedby="practice-privacy practice-feedback" required></textarea>
+        <p id="practice-privacy" data-en="These drafts stay in this tab until you reload. Leave out names and confidential details.">草稿只在当前页保留，刷新后清空。请省略姓名和机密信息。</p>
+      </div>
+      <div class="practice-output">
+        <div class="practice-stamp"><span id="note-title"></span><span id="note-state"></span></div>
+        <p id="note-preview" dir="auto"></p>
+        <div class="practice-actions">
+          <button id="note-copy" type="button" data-en="Copy draft">复制成稿</button>
+          <button id="note-save" type="button" data-en="Save .txt">下载文本</button>
+        </div>
+      </div>
+    </div>
+    <p id="practice-feedback" role="status"></p>
+    <div class="practice-share">
+      <button id="note-share" type="button"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="m9 15 6-6m-8 2-3 3a4.3 4.3 0 0 0 6 6l3-3m-2-10 3-3a4.3 4.3 0 0 1 6 6l-3 3"/></svg><span data-en="Copy blank exercise link">复制空白练习链接</span></button>
+      <p data-en="Only the topic and language travel with the link.">对方只会看到练习主题和语言，不会收到你的内容或金额。</p>
+    </div>
+    <details id="note-consult">
+      <summary id="note-consult-title"></summary>
+      <div class="practice-request">
+        <div>
+          <p id="note-scope"></p>
+          <p data-en="Optional paid service. Confirm scope, fee, timing and language with the mentor first. No outcomes are guaranteed.">自愿付费，服务范围、费用、时间和语言需与导师确认，不承诺结果。</p>
+          <a id="note-service" rel="noopener noreferrer" target="_blank" data-en="See coaching details in Chinese ↗">查看官网服务说明 ↗</a>
+        </div>
+        <div>
+          <label for="note-question" data-en="One question for the mentor">想请导师帮你判断什么？</label>
+          <textarea id="note-question" rows="2" maxlength="220" autocomplete="off" aria-describedby="note-boundary note-response"></textarea>
+          <label for="note-window" data-en="When would you like feedback?">希望何时收到建议？</label>
+          <select id="note-window" aria-describedby="note-response">
+            <option value="" data-en="Select a timeframe">请选择</option><option value="week" data-en="This week">本周</option><option value="month" data-en="This month">本月</option><option value="flex" data-en="Flexible">时间可商量</option>
+          </select>
+          <p id="note-boundary" data-en="Copy your question and timeframe only. Send it yourself to AIPMAndy on WeChat if you wish. Nothing is sent here.">只复制咨询问题和期望时间，不附练习内容。需要时请自行在微信发给 AIPMAndy。</p>
+          <div class="practice-actions">
+            <button type="button" id="note-pitch" data-en="Copy inquiry">复制咨询提纲</button>
+            <button type="button" id="note-id" data-en="Copy WeChat ID">复制微信号</button>
+          </div>
+          <p id="note-response" role="status"></p>
+        </div>
+      </div>
+    </details>
+  </div>
+</details>
 <aside id="support" aria-label="联系与项目" data-label-en="Author and project"><div class="bound">
  <div class="address"><a href="https://metaver.vip/services"><span data-en="Ask Andy">咨询 Andy</span></a><span><span data-en="WeChat">微信</span> AIPMAndy</span><button id="copy-handle" type="button"><span data-en="Copy ID">复制微信号</span></button></div>
  <div class="contacts">
@@ -453,6 +579,23 @@ footer .wrap a,#main .sub a{text-decoration:underline;text-underline-offset:3px}
  </div>
  <small class="en-hint" id="en-hint" lang="en" hidden>Longer readings, original exercises and downloads are in Chinese.</small>
 </div></aside>
+<section id="task-example" itemscope itemtype="https://schema.org/Question" aria-labelledby="task-question">
+<div class="answer-inner"><div>
+<h2 id="task-question" itemprop="name" data-en="How long can ¥80,000 in cash last after bills due soon?">有 8 万元可用现金，扣完近期款项能撑几个月？</h2>
+<div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+<p itemprop="text" data-en="Set aside ¥8,000 in extra payments due soon. With ¥10,000 in essential monthly costs and ¥2,000 in confirmed monthly income, ¥72,000 ÷ ¥8,000 gives 9.0 months at a constant rate.">另有 8,000 元近期要付，每月必要支出 10,000 元，确定收入 2,000 元。按支出和收入不变估算，余额 72,000 元 ÷ 月净支出 8,000 元 = 9.0 个月。</p>
+<p class="answer-extra" data-en="With a positive balance and no net outflow, the calculator gives no estimate in months.">余额为正且月净支出不大于零时，工具不推算月数。</p>
+<p class="answer-extra" data-en="Check weekly balances against due dates for the next 13 weeks.">按实际到期日核对未来 13 周的余额。</p>
+</div>
+<a href="#tools" data-en="Estimate cash runway">试算现金缓冲</a>
+<noscript><p class="answer-extra">互动工具需开启 JavaScript，也可直接按示例和来源核对结果。</p></noscript>
+</div><div class="answer-links">
+<strong  data-en="Verify the example">核对示例</strong>
+<a href="playbooks/03-cashflow-rescue.html" data-en="13-week plan (中文)">13 周现金流表</a>
+<a itemprop="citation" href="templates/cashflow.html" data-en="Read the guide (中文)">现金流盘点</a>
+<a itemprop="citation" href="assets/calc.js" data-en="Source (JS)">现金流计算逻辑</a>
+<a href="agent-task.json" type="application/json" lang="en">For Agent · JSON</a>
+</div></div></section>
 <dialog id="manual" aria-labelledby="manual-title">
  <h2 id="manual-title" data-en="Select the text and copy it manually">请选中文字，手动复制</h2>
  <textarea id="manual-text" readonly aria-labelledby="manual-title"></textarea>
@@ -460,7 +603,7 @@ footer .wrap a,#main .sub a{text-decoration:underline;text-underline-offset:3px}
 </dialog>
 <div class="notice-pop" id="copied" role="status" aria-live="polite"></div>
 <a href="#top" class="return-link" id="return-link" aria-label="返回顶部" data-label-en="Back to top" hidden><svg aria-hidden="true" class="" viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M12 21V4M5 11l7-7 7 7"/></svg></a>
-<div class="wrap"><div class="notice" role="note"><strong>政策注意：</strong>本项目更新日期 2026-10-30。政策可能变化，且条件因人而异。法律、医保、税务和保险事项，请以当地官方最新答复为准。计算器仅用于预算，不存储或上传你的财务信息。</div><div class="kpis"><span><strong>5</strong>个时间阶段</span><span><strong>53</strong>项行动任务</span><span><strong>24</strong>条官方来源</span><span><strong>0</strong>账号 / 安装 / 后端</span></div><section class="decision panel" id="triage"><span class="eyebrow">STEP 0 · 3分钟判断</span><h2>别从头看到尾。先确认你现在处于哪一步。</h2><p class="sub">按真实情况选择，下面只给办理顺序，不会自动判断你具有法定资格。答案不会上传。</p><div class="form-grid"><label>目前状态<select id="status-select"><option value="negotiating">收到离职通知 / 还在协商</option><option value="unemployed">已经离职 / 暂时没工作</option><option value="longtime">失业3个月以上</option></select></label><label>需要办理的城市<select id="region-select"><option value="beijing">北京</option><option value="shanghai">上海</option><option value="guangzhou">广州</option><option value="else" selected>其他地区 / 尚不确定</option></select></label><label>离职事实<select id="leaving-select"><option value="unsure">原因尚不明确 / 存在争议</option><option value="employer">公司提出解除 / 裁员</option><option value="self">自己提出辞职</option></select></label><label>医保待遇<select id="coverage-select"><option value="unknown">不清楚</option><option value="active">查询显示正常</option><option value="gap">查询显示中断</option></select></label></div><div id="route-result" class="route-result" aria-live="polite"></div><p class="note">如果没有劳动合同、跨省参保、马上退休或已有失业保险领取记录，优先向经办机构核实个案，不要照搬计算结果。</p></section><section class="workspace" id="actions" aria-label="任务清单"><aside class="sidebar"><h2>按时间阶段浏览</h2><div class="stage-list" id="stage-list"></div><div class="sidefooter">勾选进度只保存在当前浏览器。清除浏览器存储后会重置。<p><button id="reset" class="quiet" type="button">清空本地进度</button></p></div></aside><div><section class="panel"><h2>现在先做哪件事？</h2><p class="sub">搜你的问题，或选一个时间阶段和地区。每张卡片都能展开具体步骤。</p><div class="toolbar"><input id="search" type="search" placeholder="搜索：N+1、医保、失业金、简历……" aria-label="搜索行动任务"><select id="city" aria-label="选择城市"><option value="all">全国 + 北京 + 上海 + 广州</option><option value="beijing">全国 + 北京</option><option value="shanghai">全国 + 上海</option><option value="guangzhou">全国 + 广州</option></select></div><div id="progress-track" role="progressbar" aria-label="已完成任务进度"><div id="progress-fill"></div></div><div class="progress-label"><span>已完成 <b id="done-count">0</b>/<span id="total-count">53</span> 项</span><span id="progress-pct">0%</span></div></section><div class="stagehead"><div><h2 id="stage-heading">全部行动清单</h2><p id="stage-intro">按时间阶段查看任务。</p></div><span id="shown-count" class="sub"></span></div><div id="tasks" class="tasks" aria-live="polite"></div></div></section><aside class="consultation panel" id="consultation" aria-labelledby="consultation-title"><div><p class="consultation-label">作者咨询服务 · 按需了解</p><h2 id="consultation-title">想找个人一起梳理下一步？</h2><p>求职方向、简历与面试、职业转型，或 AI 应用与个人副业，都可以找这份手册的作者 AI酋长Andy 聊聊。</p><p class="consultation-note">手册持续免费开放。咨询按需选择，服务范围与费用先沟通确认。</p></div><div class="consultation-contact"><p>微信 <strong id="wechat-id">AIPMAndy</strong></p><div class="consultation-actions"><button id="copy-wechat" class="secondary" type="button">复制微信号</button><a href="https://metaver.vip/" target="_blank" rel="noopener noreferrer">先了解 Andy ↗</a></div><p class="consultation-note">添加时备注「求职咨询」或你想聊的问题，简单说说目前的情况。</p></div></aside><section class="tools" id="tools"><article class="panel tool"><h2>💰 家庭现金流计算器</h2><p class="sub">按最坏情况，手头的钱还够多久？输入金额单位为人民币元。</p><div class="form-grid"><label>可动用现金<input id="cash" type="number" inputmode="decimal" min="0" value="80000"></label><label>额外近期到期债务（未计入月支出）<input id="due" type="number" inputmode="decimal" min="0" value="10000"></label><label>每月必要支出<input id="expense" type="number" inputmode="decimal" min="0" value="10000"></label><label>每月确定收入<input id="income" type="number" inputmode="decimal" min="0" value="0"></label></div><div class="result">静态现金安全期<br><b id="runway">—</b></div><p id="calc-detail" class="note"></p><p class="note">谨慎：此处债务必须是【尚未计入每月支出】的额外到期款，否则会重复扣款。重大决策请优先填写13周现金流表；还应考虑突发医疗费、收入波动与投资流动性。</p></article><article class="panel tool"><h2>🗣️ HR 谈判话术</h2><p class="sub">收到解除通知时先确认事实，避免在压力下匆忙签字。</p><div id="hr-script" class="template">你好，我已收到公司关于岗位调整的沟通。请先明确此次解除是公司单方解除，还是希望与我协商解除；如属单方解除，请说明法律依据。也请将补偿计算方式、未结工资及奖金、离职证明、社保缴纳截止月份和支付日期整理成书面方案。我核对后再回复，谢谢。</div><div class="hero-actions"><button id="copy-script" class="secondary" type="button">复制话术</button><button id="download" class="primary" type="button">下载我的任务清单 ↓</button></div><p class="note">此话术不构成个案法律意见。遇到较大补偿争议，请咨询法律专业人士。</p></article><article class="panel tool" id="weekly-planner"><h2>🧾 13周现金流自动计算</h2><p class="sub">直接填本周实际确定会到账的钱，以及到期要付的钱。周末余额自动计算，帮你找到第一周资金缺口。数据不上传。</p><label style="display:block;max-width:240px">第1周期初可动用现金（元）<input id="weekly-start" type="number" min="0" value="80000" inputmode="decimal"></label><details><summary class="secondary">展开填写13周账单</summary><div class="table-scroll"><table class="week-table"><thead><tr><th>周</th><th>确定流入</th><th>生活/住房</th><th>到期债务</th><th>其他必要</th><th>周末余额</th></tr></thead><tbody id="weekly-rows"></tbody></table></div></details><div class="result">第1个可能出现资金缺口的周<br><b id="first-negative">—</b></div><p id="weekly-detail" class="note"></p><button id="weekly-export" class="secondary" type="button">导出我填的13周CSV ↓</button><p class="note"><strong>防重复计数</strong> 如果房贷已填在“生活/住房”，不要又把同一期房贷填到“到期债务”。申请中但尚未核定的失业金、未到账补偿和口头订单，基础情景先填0。</p></article><article class="panel tool" id="labor-tool"><h2>🧮 N / 2N 补偿金额试算</h2><p class="sub">只用于核对算术。必须先判断是否依法属于经济补偿、代通知金或违法解除赔偿的情形。</p><div class="form-grid"><label>已工作完整年数<input id="work-years" type="number" min="0" max="80" step="1" value="3"></label><label>超出整年的月数<input id="work-months" type="number" min="0" max="11" step="1" value="8"></label><label>解除前12个月平均工资（元）<input id="avg-wage" type="number" min="0" value="15000"></label><label>上个月工资（仅提示不同口径）<input id="last-wage" type="number" min="0" value="15000"></label></div><div class="result">按工龄估算 N<br><b id="n-result">—</b></div><p id="labor-note" class="note"></p><p class="note">**特别注意：**没有处理高工资封顶、工龄争议、医疗期、合同类别等例外。2N仅在符合法定违法解除赔偿情形时可能适用；不自动把N+1或2N作为应赔金额。</p><p class="note"><a href="playbooks/01-labor-exit.html">完整法律情形及补偿表 →</a></p></article><article class="panel tool"><h2>📅 13周真实现金流表</h2><p class="sub">静态月度计算可能漏掉集中还款。按到账周和到期周逐笔填表，不能把同一笔房贷/债务重复扣除。</p><p><a class="secondary" href="templates/13-week-cashflow.csv" download>下载13周空白CSV ↓</a></p><p class="note"><a href="playbooks/03-cashflow-rescue.html">填写方法、风险预警、保守/基准情景</a></p></article></section></div><section id="sources" class="links"><h2>政策原文，不靠传言</h2><p class="sub"><a href="source-audit.html">打开 24 条官方来源复核工作台 →</a> · 优先列官方文件。金额、资格和程序按个人实际情况重新核验。欢迎通过 GitHub Issue 提交城市政策更新。</p><div class="links-grid" style="margin-top:20px"><div class="resource"><a target="_blank" rel="noopener noreferrer" href="https://rsj.gz.gov.cn/zcfg/flfg/content/post_7993969.html">《中华人民共和国劳动合同法》 ↗</a><div>广州市人社局（转载劳动合同法） · 核验 2026-10-08</div></div>
+<div class="wrap"><div class="notice" role="note"><strong>政策注意：</strong>本项目更新日期 2026-10-30。政策可能变化，且条件因人而异。法律、医保、税务和保险事项，请以当地官方最新答复为准。计算器仅用于预算，不存储或上传你的财务信息。</div><div class="kpis"><span><strong>5</strong>个时间阶段</span><span><strong>53</strong>项行动任务</span><span><strong>24</strong>条官方来源</span><span><strong>0</strong>账号 / 安装 / 后端</span></div><section class="decision panel" id="triage"><span class="eyebrow">STEP 0 · 3分钟判断</span><h2>别从头看到尾。先确认你现在处于哪一步。</h2><p class="sub">按真实情况选择，下面只给办理顺序，不会自动判断你具有法定资格。答案不会上传。</p><div class="form-grid"><label>目前状态<select id="status-select"><option value="negotiating">收到离职通知 / 还在协商</option><option value="unemployed">已经离职 / 暂时没工作</option><option value="longtime">失业3个月以上</option></select></label><label>需要办理的城市<select id="region-select"><option value="beijing">北京</option><option value="shanghai">上海</option><option value="guangzhou">广州</option><option value="else" selected>其他地区 / 尚不确定</option></select></label><label>离职事实<select id="leaving-select"><option value="unsure">原因尚不明确 / 存在争议</option><option value="employer">公司提出解除 / 裁员</option><option value="self">自己提出辞职</option></select></label><label>医保待遇<select id="coverage-select"><option value="unknown">不清楚</option><option value="active">查询显示正常</option><option value="gap">查询显示中断</option></select></label></div><div id="route-result" class="route-result" aria-live="polite"></div><p class="note">如果没有劳动合同、跨省参保、马上退休或已有失业保险领取记录，优先向经办机构核实个案，不要照搬计算结果。</p></section><section class="workspace" id="actions" aria-label="任务清单"><aside class="sidebar"><h2>按时间阶段浏览</h2><div class="stage-list" id="stage-list"></div><div class="sidefooter">勾选进度只保存在当前浏览器。清除浏览器存储后会重置。<p><button id="reset" class="quiet" type="button">清空本地进度</button></p></div></aside><div><section class="panel"><h2>现在先做哪件事？</h2><p class="sub">搜你的问题，或选一个时间阶段和地区。每张卡片都能展开具体步骤。</p><div class="toolbar"><input id="search" type="search" placeholder="搜索：N+1、医保、失业金、简历……" aria-label="搜索行动任务"><select id="city" aria-label="选择城市"><option value="all">全国 + 北京 + 上海 + 广州</option><option value="beijing">全国 + 北京</option><option value="shanghai">全国 + 上海</option><option value="guangzhou">全国 + 广州</option></select></div><div id="progress-track" role="progressbar" aria-label="已完成任务进度"><div id="progress-fill"></div></div><div class="progress-label"><span>已完成 <b id="done-count">0</b>/<span id="total-count">53</span> 项</span><span id="progress-pct">0%</span></div></section><div class="stagehead"><div><h2 id="stage-heading">全部行动清单</h2><p id="stage-intro">按时间阶段查看任务。</p></div><span id="shown-count" class="sub"></span></div><div id="tasks" class="tasks" aria-live="polite"></div></div></section><aside class="consultation panel" id="consultation" aria-labelledby="consultation-title"><div><p class="consultation-label">作者咨询服务 · 按需了解</p><h2 id="consultation-title">想找个人一起梳理下一步？</h2><p>求职方向、简历与面试、职业转型，或 AI 应用与个人副业，都可以找这份手册的作者 AI酋长Andy 聊聊。</p><p class="consultation-note">手册持续免费开放。咨询按需选择，服务范围与费用先沟通确认。</p></div><div class="consultation-contact"><p>微信 <strong id="wechat-id">AIPMAndy</strong></p><div class="consultation-actions"><button id="copy-wechat" class="secondary" type="button">复制微信号</button><a href="https://metaver.vip/" target="_blank" rel="noopener noreferrer">先了解 Andy ↗</a></div><p class="consultation-note">添加时备注「求职咨询」或你想聊的问题，简单说说目前的情况。</p></div></aside><section class="tools" id="tools"><article class="panel tool"><h2>💰 家庭现金流计算器</h2><p class="sub">按最坏情况，手头的钱还够多久？输入金额单位为人民币元。</p><div class="form-grid"><label>可动用现金<input id="cash" type="number" inputmode="decimal" min="0" value="80000"></label><label>额外近期到期债务（未计入月支出）<input id="due" type="number" inputmode="decimal" min="0" value="10000"></label><label>每月必要支出<input id="expense" type="number" inputmode="decimal" min="0" value="10000"></label><label>每月确定收入<input id="income" type="number" inputmode="decimal" min="0" value="0"></label></div><div class="result">静态现金安全期<br><b id="runway">—</b></div><p id="calc-detail" class="note"></p><p class="note">谨慎：此处债务必须是【尚未计入每月支出】的额外到期款，否则会重复扣款。重大决策请优先填写13周现金流表；还应考虑突发医疗费、收入波动与投资流动性。</p></article><article class="panel tool"><h2>🗣️ HR 谈判话术</h2><p class="sub">收到解除通知时先确认事实，避免在压力下匆忙签字。</p><div id="hr-script" class="template">你好，我已收到公司关于岗位调整的沟通。请先明确此次解除是公司单方解除，还是希望与我协商解除；如属单方解除，请说明法律依据。也请将补偿计算方式、未结工资及奖金、离职证明、社保缴纳截止月份和支付日期整理成书面方案。我核对后再回复，谢谢。</div><div class="hero-actions"><button id="copy-script" class="secondary" type="button">复制话术</button><button id="download" class="primary" type="button">下载我的任务清单 ↓</button></div><p class="note">此话术不构成个案法律意见。遇到较大补偿争议，请咨询法律专业人士。</p></article><article class="panel tool" id="weekly-planner"><h2>🧾 13周现金流自动计算</h2><p class="sub">直接填本周实际确定会到账的钱，以及到期要付的钱。周末余额自动计算，帮你找到第一周资金缺口。数据不上传。</p><label style="display:block;max-width:240px">第1周期初可动用现金（元）<input id="weekly-start" type="number" min="0" value="80000" inputmode="decimal"></label><details><summary class="secondary">展开填写13周账单</summary><div class="table-scroll"><table class="week-table"><thead><tr><th>周</th><th>确定流入</th><th>生活/住房</th><th>到期债务</th><th>其他必要</th><th>周末余额</th></tr></thead><tbody id="weekly-rows"></tbody></table></div></details><div class="result">第1个可能出现资金缺口的周<br><b id="first-negative">—</b></div><p id="weekly-detail" class="note"></p><button id="weekly-export" class="secondary" type="button">导出我填的13周CSV ↓</button><p class="note"><strong>防重复计数</strong> 如果房贷已填在“生活/住房”，不要又把同一期房贷填到“到期债务”。申请中但尚未核定的失业金、未到账补偿和口头订单，基础情景先填0。</p></article><article class="panel tool" id="labor-tool"><h2>🧮 N / 2N 补偿金额试算</h2><p class="sub">只用于核对算术。必须先判断是否依法属于经济补偿、代通知金或违法解除赔偿的情形。</p><div class="form-grid"><label>已工作完整年数<input id="work-years" type="number" min="0" max="80" step="1" value="3"></label><label>超出整年的月数<input id="work-months" type="number" min="0" max="11" step="1" value="8"></label><label>解除前12个月平均工资（元）<input id="avg-wage" type="number" min="0" value="15000"></label><label>上个月工资（仅提示不同口径）<input id="last-wage" type="number" min="0" value="15000"></label></div><div class="result">按工龄估算 N<br><b id="n-result">—</b></div><p id="labor-note" class="note"></p><p class="note">**特别注意：**没有处理高工资封顶、工龄争议、医疗期、合同类别等例外。2N仅在符合法定违法解除赔偿情形时可能适用；不自动把N+1或2N作为应赔金额。</p><p class="note"><a href="playbooks/01-labor-exit.html">完整法律情形及补偿表 →</a></p></article><article class="panel tool"><h2>📅 13周真实现金流表</h2><p class="sub">静态月度计算可能漏掉集中还款。按到账周和到期周逐笔填表，不能把同一笔房贷/债务重复扣除。</p><p><a class="secondary" href="templates/13-week-cashflow.csv" download>下载13周空白CSV ↓</a></p><p class="note"><a href="playbooks/03-cashflow-rescue.html">填写方法、风险预警、保守/基准情景</a></p></article></section></div><section id="sources" class="links"><h2>政策原文，不靠传言</h2><p class="sub"><a href="source-audit.html">打开 24 条官方来源复核工作台 →</a> · 优先列官方文件。金额、资格和程序按个人实际情况重新核验。欢迎通过 GitHub Issue 提交城市政策更新。</p><p class="sub"><a href="templates/city-policy.html" data-en="Blank city policy worksheet (中文)">城市政策空白核对表</a></p><div class="links-grid" style="margin-top:20px"><div class="resource"><a target="_blank" rel="noopener noreferrer" href="https://rsj.gz.gov.cn/zcfg/flfg/content/post_7993969.html">《中华人民共和国劳动合同法》 ↗</a><div>广州市人社局（转载劳动合同法） · 核验 2026-10-08</div></div>
 <div class="resource"><a target="_blank" rel="noopener noreferrer" href="https://rsj.beijing.gov.cn/xxgk/2024zcwj/202507/t20250729_4161229.html">北京：关于调整失业保险金发放标准的通告 ↗</a><div>北京市人社局 · 核验 2026-10-08</div></div>
 <div class="resource"><a target="_blank" rel="noopener noreferrer" href="https://rsj.sh.gov.cn/tlqbz_17564/20260817/t0035_1443144.html">上海：2026年失业保险金发放标准 ↗</a><div>上海市人社局 · 核验 2026-10-08</div></div>
 <div class="resource"><a target="_blank" rel="noopener noreferrer" href="https://rsj.sh.gov.cn/tzcjd_17352_17352/20260812/t0035_1443066.html">上海：失业保险金申领发放实施办法问答 ↗</a><div>上海市人社局 · 核验 2026-10-08</div></div>
@@ -635,11 +778,133 @@ render();calc()})();
       url.searchParams.set('lang',t('zh','en'));
       copy(url.href, ()=>t('已复制公开链接，不含个人记录','Public link copied. Your records stay private.'),by('public-link'));
     };
+    let refreshPractice;
+    // Drafts are never persisted. Only the public exercise and language may enter a link.
+    function mountPractice(config) {
+      const box=by('practice-note'), fields=[by('note-left'),by('note-right')];
+      const labels=fields.map(el=>by(el.id+'-label'));
+      const drafts=new Map(), question=by('note-question'), when=by('note-window');
+      const money=[];
+      const topic=()=>choices.length?choices[active].dataset.choice:Object.keys(config.cases)[0];
+      const referred=params.get('from')==='exercise';
+      const invalidTopic=pick!==null && !choices.some(item=>item.dataset.choice===pick);
+      const eventName='freekit:practice';
+      const source=referred&&!invalidTopic?'exercise':document.referrer?'referral':'direct';
+      function signal(action) {
+        window.dispatchEvent(new CustomEvent(eventName,{detail:{guide:config.site,action,source}}));
+      }
+      let current='',ready=false,numberError=null;
+      const complete=new Set();
+      const result=by('note-preview'), feedback=by('practice-feedback'), response=by('note-response');
+      const output=(a,b)=>{
+        return labels[0].textContent+'\n'+a+'\n\n'+labels[1].textContent+'\n'+b;
+      };
+      function draw(){
+        const values=fields.map((el,j)=>el.value.trim()||'〔'+labels[j].textContent+'〕');
+        result.textContent=output(...values);
+        result.lang=root.lang;
+        ready=!numberError&&fields.every(el=>el.value.trim());
+        by('note-state').textContent=ready?t('已填好','Ready'):t('预览','Preview');
+        if(ready&&box.open&&!complete.has(current)){
+          complete.add(current);signal('draft_ready');
+        }
+      }
+      function sync(){
+        const next=topic(), recipe=config.cases[next];
+        if(current!==next){
+          if(current)drafts.set(current,fields.map(el=>el.value));
+          current=next;
+          fields.forEach((el,j)=>{el.value=drafts.get(next)?.[j]||'';el.removeAttribute('aria-invalid');});
+        }
+        by('practice-label').textContent=t(config.mode==='compare'?'整理'+recipe[0][0]:'写一份'+recipe[0][0],recipe[0][1]+' · Draft your own');
+        by('practice-hint').textContent=t(...config.purpose);
+        by('note-title').textContent=t(...recipe[0]);
+        labels.forEach((el,j)=>el.textContent=t(...recipe[j+1]));
+        by('note-consult-title').textContent=t('需要反馈？了解','Explore ')+t(...config.service[0]);
+        by('note-scope').textContent=t(...config.service[1]);
+        feedback.textContent=response.textContent='';
+        if(referred){
+          const welcome=by('practice-arrival');
+          welcome.hidden=false;
+          welcome.textContent=invalidTopic?t('原主题已变更，已打开默认练习。可在上方重新选择。','That topic has changed. This is the default exercise. You can choose another one above.'):t('你收到的是空白练习。填入自己的内容，即可复制或下载。','You’ve opened a blank exercise. Add your own details to copy or save a draft.');
+        }
+        draw();
+      }
+
+      const service=by('note-service');
+      service.href='https://metaver.vip/services#'+config.target;
+      service.addEventListener('click',()=>signal('service_open'));
+      box.addEventListener('toggle',()=>{if(box.open)signal('exercise_open');});
+      fields.concat(money).forEach(el=>el.addEventListener('input',()=>{
+        if(fields.includes(el)&&el.value.trim())el.removeAttribute('aria-invalid');
+        feedback.textContent='';
+        draw();
+      }));
+      function validate(){
+        draw();
+        fields.forEach(el=>el.setAttribute('aria-invalid',String(!el.value.trim())));
+        const missing=fields.find(el=>!el.value.trim());
+        if(!ready){
+          feedback.textContent=numberError?result.textContent:t('请补齐两项内容后再带走成稿。','Fill in both fields before copying or saving.');
+          (numberError||missing).focus();
+        }
+        return ready;
+      }
+      async function take(id,value,message,action,area=feedback){
+        const button=by(id);
+        if(button.hasAttribute('aria-busy'))return;
+        area.textContent=t('正在复制…','Copying…');
+        await copy(value,()=>message,button);
+        if(by('manual').open){
+          area.textContent=t('自动复制未获允许，请在弹窗中手动复制。','Clipboard unavailable. Select and copy the text manually.');
+        }else{
+          area.textContent=message;signal(action);
+        }
+      }
+      by('note-copy').onclick=()=>{if(validate())take('note-copy',result.textContent,t('成稿已复制，可粘贴后再编辑。','Draft copied. You can edit it after pasting.'),'draft_copied');};
+      by('note-save').onclick=()=>{
+        if(!validate())return;
+        try{
+          const a=document.createElement('a');
+          a.href=URL.createObjectURL(new Blob([result.textContent+'\n'],{type:'text/plain;charset=utf-8'}));
+          a.download=config.site+'-'+current+'.txt';
+          document.body.append(a);a.click();a.remove();
+          setTimeout(()=>URL.revokeObjectURL(a.href),30000);
+          feedback.textContent=t('已请求下载。若未保存，请复制成稿。','Download requested. You can copy the draft if it doesn’t save.');
+          signal('download_requested');
+        }catch{feedback.textContent=t('此处无法下载，请复制成稿。','Download unavailable. Copy the draft instead.');}
+      };
+      by('note-share').onclick=()=>{
+        const url=new URL(canonical);
+        if(choices.length)url.searchParams.set('topic',current);
+        url.searchParams.set('lang',t('zh','en'));
+        url.searchParams.set('from','exercise');url.hash='practice-note';
+        take('note-share',url.href,t('已复制空白练习链接，不含填写内容。','Blank exercise link copied. Your entries stay private.'),'blank_link_copied');
+      };
+      by('note-consult').addEventListener('toggle',e=>{if(e.target.open)signal('coaching_details');});
+      by('note-id').onclick=()=>take('note-id','AIPMAndy',t('已复制微信号 AIPMAndy。','Copied WeChat ID AIPMAndy.'),'wechat_copied',response);
+      [question,when].forEach(el=>el.addEventListener('input',()=>{el.removeAttribute('aria-invalid');response.textContent='';}));
+      by('note-pitch').onclick=()=>{
+        const empty=[question,when].find(el=>!el.value.trim());
+        if(empty){
+          response.textContent=empty===question?t('请写下想请教的具体问题。','Please add your question.'):t('请选择期望时间。','Choose a timeframe.');
+          empty.setAttribute('aria-invalid','true');empty.focus();return;
+        }
+        const pitch=t('Andy 你好，我想了解','Hi Andy, I’m interested in ')+t(...config.service[0])+t('。','. ')+
+          '\n'+question.value.trim()+'\n'+t('期望时间为','Preferred timing is ')+when.selectedOptions[0].textContent+
+          '\n'+t('请介绍服务方式、费用和可约时间。','Could you share the format, fee and availability?');
+        take('note-pitch',pitch,t('已复制，尚未发送。可自行粘贴到微信。','Copied, not sent. Paste into WeChat if you wish.'),'inquiry_copied',response);
+      };
+      if(location.hash==='#practice-note')box.open=true;
+      return sync;
+    }
+
     function choose(n) {
       active=(n + choices.length) % choices.length;
       choices.forEach((b,i) => b.setAttribute('aria-pressed', String(i===active)));
       all('#lead [data-panel]').forEach((p,i) => {p.hidden=i!==active;});
       update();
+      refreshPractice?.();
     }
     choices.forEach((b,i) => b.addEventListener('click', () => choose(i)));
     const change = node => node.dispatchEvent(new Event('change',{bubbles:true}));
@@ -1032,7 +1297,7 @@ render();calc()})();
     window.guideTerm = s => english ? lookup(s) : s;
     function translateNode(node){
       const parent=node.parentElement;
-      if(!parent || parent.closest('script,style,textarea,svg,#lead,#mast,#support,#manual,.notice-pop,[data-en],[contenteditable]')) return;
+      if(!parent || parent.closest('script,style,textarea,svg,#lead,#mast,#support,#practice-note,#manual,.notice-pop,[data-en],[contenteditable]')) return;
       if(parent.closest('#jobRows td') && !parent.matches('option,button') && !parent.hasAttribute('colspan')) return;
       if(original.has(node)){
         const [zh,en]=original.get(node);
@@ -1078,11 +1343,11 @@ render();calc()})();
         scope.querySelectorAll('a[href]').forEach(setReadingLink);
       }
       if(scope.nodeType===3) return translateNode(scope);
-      if(scope.nodeType!==1 || scope.matches('script,style,textarea,svg,#lead,#mast,#support,#manual,[data-en]'))return;
+      if(scope.nodeType!==1 || scope.matches('script,style,textarea,svg,#lead,#mast,#support,#practice-note,#manual,[data-en]'))return;
       const nodes=document.createTreeWalker(scope,NodeFilter.SHOW_TEXT);
       while(nodes.nextNode())translateNode(nodes.currentNode);
       for (const el of [scope,...scope.querySelectorAll('[placeholder],[aria-label]')]) {
-        if (el.closest('#lead,#mast,#support,#manual,[data-label-en]'))continue;
+        if (el.closest('#lead,#mast,#support,#practice-note,#manual,[data-label-en]'))continue;
         for(const attr of ['placeholder','aria-label']) {
           if (!el.hasAttribute(attr)) continue;
           const key='data-original-'+attr;
@@ -1122,7 +1387,7 @@ render();calc()})();
       });
       by('en-hint').hidden=!english;
       if (choices.length) choose(active);
-      else update();
+      else { update(); refreshPractice(); }
       by('en-hint').textContent="Chinese originals open in a new tab. Close that tab to return to this exercise.";
       localizeReader(document.body);
     }
@@ -1136,6 +1401,97 @@ render();calc()})();
       }
       applyLanguage();
     };
+    refreshPractice=mountPractice({
+      "cases": {
+        "before": [
+          [
+            "离职交接单",
+            "Exit checklist"
+          ],
+          [
+            "手头已有的材料",
+            "Records I have"
+          ],
+          [
+            "待书面确认的事",
+            "Ask for written confirmation"
+          ]
+        ],
+        "week": [
+          [
+            "本周处理清单",
+            "This week’s priorities"
+          ],
+          [
+            "第一件要核对的事",
+            "First thing to check"
+          ],
+          [
+            "联系谁，何时完成",
+            "Who to contact and when"
+          ]
+        ],
+        "month3": [
+          [
+            "求职复盘",
+            "Job search review"
+          ],
+          [
+            "常停在哪一步",
+            "Where I get stuck"
+          ],
+          [
+            "下次只改变一件事",
+            "One change to try"
+          ]
+        ],
+        "month6": [
+          [
+            "一周安排",
+            "Weekly plan"
+          ],
+          [
+            "本周必须处理的事",
+            "This week’s priority"
+          ],
+          [
+            "留给求职的时间",
+            "Time set aside for job hunting"
+          ]
+        ],
+        "year": [
+          [
+            "重返职场提纲",
+            "Return to work"
+          ],
+          [
+            "这一年做成的一件事",
+            "One result from this year"
+          ],
+          [
+            "能说明哪项岗位能力",
+            "Relevant skill it demonstrates"
+          ]
+        ]
+      },
+      "site": "how-to-survive-unemployment",
+      "purpose": [
+        "把今天要做的事写下来",
+        "Plan one step for today"
+      ],
+      "service": [
+        [
+          "求职陪跑",
+          "Job search coaching"
+        ],
+        [
+          "需要他人反馈？可了解如何梳理目标岗位、项目经历和面试表达。",
+          "Get feedback on role fit, project evidence and interview answers."
+        ]
+      ],
+      "target": "career",
+      "mode": "record"
+    });
     applyLanguage();
   };
   if (document.readyState==='loading') document.addEventListener('DOMContentLoaded',init,{once:true});

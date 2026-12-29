@@ -33,10 +33,14 @@ footer strong{color:#2b6144}
 :where(a,button,input):focus-visible{outline:3px solid #4e9570;outline-offset:4px}
 @media(max-width:700px){header nav{padding:12px 18px;min-height:60px;gap:16px}.wrap{padding:20px 17px 60px}article{padding:34px 22px;border-radius:18px}article::before{font-size:9px}h1{font-size:clamp(30px,8vw,43px)}h2{font-size:clamp(23px,6vw,29px)}table{min-width:520px}footer{padding-top:40px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
-</style>
-<link rel="canonical" href="https://aipmandy.github.io/how-to-survive-unemployment/templates/cashflow.html">
+</style><link rel="canonical" href="https://aipmandy.github.io/how-to-survive-unemployment/templates/cashflow.html">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aipmandy.github.io/how-to-survive-unemployment/templates/cashflow.html">
 <meta property="og:image" content="https://aipmandy.github.io/how-to-survive-unemployment/assets/social-preview-a.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "家庭现金流盘点模板 · 失业了咋办", "description": "静态现金安全期：max(0, 银行可用现金 - 近期必要还款) ÷ max(0.01, 每月必要支出合计 - 每月确定收入)。", "url": "https://aipmandy.github.io/how-to-survive-unemployment/templates/cashflow.html", "inLanguage": "zh-CN", "author": {"@type": "Person", "name": "AI酋长Andy", "url": "https://metaver.vip/"}, "publisher": {"@type": "Organization", "name": "星觉科技", "url": "https://www.a6no1.cn/"}}</script>
+<meta property="og:title" content="家庭现金流盘点模板 · 失业了咋办">
+<meta property="og:description" content="按真实步骤操作的失业自救指南：家庭现金流盘点模板">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://aipmandy.github.io/how-to-survive-unemployment/templates/cashflow.html", "name": "家庭现金流盘点模板 · 失业了咋办", "description": "按真实步骤操作的失业自救指南：家庭现金流盘点模板", "inLanguage": "zh-CN", "author": {"@type": "Person", "name": "AI酋长Andy", "url": "https://metaver.vip/"}, "publisher": {"@type": "Organization", "name": "星觉科技", "url": "https://www.a6no1.cn/"}}</script>
 </head><body><header><nav aria-label="文档目录"><a href="../index.html"><strong>失业了咋办 ↗</strong></a><a href="https://metaver.vip/" target="_blank" rel="noopener noreferrer">Andy 官网 ↗</a> <a href="../guides/00-start-here.html">开始这里</a> <a href="../guides/01-before.html">失业前</a> <a href="../guides/02-first-week.html">前7天</a> <a href="../guides/03-three-months.html">三个月</a> <a href="../guides/04-six-months.html">六个月</a> <a href="../guides/05-one-year.html">一年</a> <a href="../guides/beijing.html">北京政策</a> <a href="../guides/shanghai.html">上海政策</a> <a href="../guides/guangzhou.html">广州政策</a></nav></header><div class="wrap"><a class="back" href="../index.html">← 返回互动行动清单</a><article><h1>家庭现金流盘点模板</h1>
 <blockquote>每月花15分钟填写。数值不要上传到公开 Issue 或 PR。</blockquote>
 <div class="table-scroll"><table><thead><tr><th>项目</th><th>金额（元）</th><th>备注</th></tr></thead><tbody>
@@ -48,8 +52,11 @@ footer strong{color:#2b6144}
 <tr><td>每月其他必要支出</td><td></td><td></td></tr>
 <tr><td>每月确定到手收入</td><td></td><td>不算承诺未付的订单</td></tr>
 </tbody></table></div>
-<p><strong>静态现金安全期</strong>：<code>max(0, 银行可用现金 - 近期必要还款) ÷ max(0.01, 每月必要支出合计 - 每月确定收入)</code>。</p>
-<blockquote>若每月确定收入不低于必要支出，不宜按这个除法预测“无限期安全”。你仍然需要留出突发医疗、设备维修、收入波动的应急资金。</blockquote>
+<p><strong>现金能支撑几个月？</strong></p>
+<p>先从可用现金中扣掉近期另需支付的款项，不重复计算月支出。余额为负时先列出缺口，为零时没有现金缓冲。再用必要月支出减去每月确定收入。</p>
+<p>只有余额和每月净支出都大于零时，才计算“余额 ÷ 每月净支出”。如果每月净支出不大于零，工具显示“静态未见净流出”，不估算月份。</p>
+<p>示例中可用现金 80,000 元，另需支付 8,000 元，每月必要支出 10,000 元，确定收入 2,000 元。余额 72,000 元，月净支出 8,000 元，可支撑约 9.0 个月。可用<a href="../index.html#tools">原计算器</a>核对结果，再按实际到期日排出 13 周现金流。</p>
+<blockquote>静态测算无法覆盖收入波动、突发医疗或设备维修。</blockquote>
 <p>每周复核：</p>
 <ul>
 <li>☐ 有没有已到期或将到期的还款？</li>
