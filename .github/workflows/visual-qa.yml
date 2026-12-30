@@ -34,7 +34,7 @@ jobs:
                 page=browser.new_page(viewport={'width':w,'height':h},device_scale_factor=1,accept_downloads=True)
                 errors=[]
                 page.on('pageerror',lambda e:errors.append(str(e)))
-                page.goto('http://127.0.0.1:8765/index.html',wait_until='load')
+                page.goto('http://127.0.0.1:8765/index.html?lang=zh',wait_until='load')
                 page.locator('#tasks .task').first.wait_for(timeout=12000)
                 assert '先做哪件事' in page.locator('h1').inner_text()
                 assert page.locator('.kpis').count()==1
