@@ -36,8 +36,8 @@ jobs:
                 page.on('pageerror',lambda e:errors.append(str(e)))
                 page.goto('http://127.0.0.1:8765/index.html',wait_until='load')
                 page.locator('#tasks .task').first.wait_for(timeout=12000)
-                assert '先把下一步做好' in page.locator('h1').inner_text()
-                assert page.locator('.product-stage .showcase-window').count()==1
+                assert '先做哪件事' in page.locator('h1').inner_text()
+                assert page.locator('.kpis').count()==1
                 assert page.locator('#stage-list button').count()==6
                 page.screenshot(path=str(out/(label+'-hero.png')),full_page=False)
                 horizontal=page.evaluate('Math.max(document.documentElement.scrollWidth,document.body.scrollWidth)-window.innerWidth')
